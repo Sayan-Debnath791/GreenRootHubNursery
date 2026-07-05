@@ -111,4 +111,3 @@ The Express server serves `client/build/index.html` for ALL non-API routes (SPA 
 | POST | /api/ai/chat | User | AI chat |
 | POST | /api/ai/identify | User | Identify plant from image |
 | POST | /api/ai/estimate | User | Estimate plant from answers |
-# GreenRootHub
