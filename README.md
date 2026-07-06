@@ -1,4 +1,4 @@
-# 🌿 GreenRootHub — React Edition
+# 🌿 GreenRootHub — An online Nursery
 
 Full-stack plant nursery with **React frontend** + **Node.js/Express backend**.
 
@@ -8,7 +8,7 @@ Full-stack plant nursery with **React frontend** + **Node.js/Express backend**.
 
 ```
 greenroothub_updated/
-├── client/                   ← React frontend (NEW)
+├── client/                   ← React frontend 
 │   ├── public/
 │   │   └── index.html
 │   ├── src/
@@ -17,12 +17,12 @@ greenroothub_updated/
 │   │   ├── GreenRootHub.jsx  ← Client-facing React app
 │   │   └── GreenRootHubAdmin.jsx ← Admin React app
 │   └── package.json
-├── controllers/              ← Express controllers (unchanged)
-├── routes/                   ← Express routes (unchanged)
-├── config/                   ← DB, mailer, AI config (unchanged)
-├── middleware/               ← Auth & upload middleware (unchanged)
-├── uploads/                  ← Plant image uploads (unchanged)
-├── server.js                 ← Express server — now serves React build
+├── controllers/              ← Express controllers
+├── routes/                   ← Express routes
+├── config/                   ← DB, mailer, AI config
+├── middleware/               ← Auth & upload middleware
+├── uploads/                  ← Plant image uploads
+├── server.js                 ← Express server 
 ├── package.json
 └── .env
 ```
